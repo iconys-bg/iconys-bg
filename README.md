@@ -1,16 +1,42 @@
-## Hi there 👋
+# iconys.bg
 
-<!--
-**iconys-bg/iconys-bg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering intelligence for high-trust teams.
 
-Here are some ideas to get you started:
+We build self-hosted products for engineering knowledge, business operations, and AI-assisted software delivery.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: https://iconys.bg
+- Contact: iconys@iconys.bg
+
+## Public work
+
+### Iconys Knowledge Engine
+
+Open-source CAD-first enterprise RAG with hybrid retrieval, graph-aware reasoning, project memory, and tenant isolation.
+
+- GitHub: https://github.com/iconys-bg/iconys-knowledge-engine
+- Docker Hub: https://hub.docker.com/r/iconys/iconys-knowledge-engine
+- Product page: https://iconys.bg/products/knowledge-engine/
+- Latest release: https://github.com/iconys-bg/iconys-knowledge-engine/releases/tag/v0.1.0
+
+## 10-minute self-hosted quickstart
+
+```bash
+git clone https://github.com/iconys-bg/iconys-knowledge-engine.git
+cd iconys-knowledge-engine
+cp .env.example .env
+docker compose up -d
+```
+
+Then run the service:
+
+```bash
+cargo run
+curl http://localhost:3030/v1/health
+```
+
+## Focus
+
+- CAD-first knowledge systems
+- Self-hosted enterprise RAG
+- Evidence-first retrieval and memory
+- Practical AI infrastructure for real teams
